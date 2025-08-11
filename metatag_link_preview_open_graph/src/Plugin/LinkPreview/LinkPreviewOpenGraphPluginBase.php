@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Drupal\metatag_link_preview_open_graph\Plugin\LinkPreview;
 
 use Drupal\Component\Utility\Html;
-use Drupal\metatag_link_preview\Annotation\LinkPreview;
 use Drupal\metatag_link_preview\LinkPreviewPluginBase;
 
 /**
