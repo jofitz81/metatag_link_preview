@@ -4,17 +4,14 @@ declare(strict_types=1);
 
 namespace Drupal\metatag_link_preview_open_graph\Plugin\LinkPreview;
 
-use Drupal\metatag_link_preview\Annotation\LinkPreview;
+use Drupal\Core\StringTranslation\TranslatableMarkup;
+use Drupal\metatag_link_preview\Attribute\LinkPreview;
 
-/**
- * Plugin implementation of the link_preview.
- *
- * @LinkPreview(
- *   id = "facebook",
- *   label = @Translation("Facebook"),
- *   description = @Translation("An indication of how the page will appear when shared to Facebook.")
- * )
- */
+#[LinkPreview(
+  id: "facebook",
+  label: new TranslatableMarkup("Facebook"),
+  description: new TranslatableMarkup("An indication of how the page will appear when shared to Facebook.")
+)]
 class Facebook extends LinkPreviewOpenGraphPluginBase {
 
   /**

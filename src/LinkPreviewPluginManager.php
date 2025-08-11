@@ -7,7 +7,7 @@ namespace Drupal\metatag_link_preview;
 use Drupal\Core\Cache\CacheBackendInterface;
 use Drupal\Core\Extension\ModuleHandlerInterface;
 use Drupal\Core\Plugin\DefaultPluginManager;
-use Drupal\metatag_link_preview\Annotation\LinkPreview;
+use Drupal\metatag_link_preview\Attribute\LinkPreview;
 
 /**
  * LinkPreview plugin manager.
